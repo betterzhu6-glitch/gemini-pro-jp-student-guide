@@ -2,6 +2,14 @@
 
 > 基于 [原实践帖](https://linux.do/t/topic/3206980) 整理优化，结合实操常见卡点补充了完整图文流程、日区三档方案对比、地区机制区分、排错指南与常见问题 FAQ。
 
+## 维护者网站与配套 AI 资源
+
+| 入口 | 内容与直达链接 |
+| :--- | :--- |
+| **[🎁 AI 福利站 · 免费教程与排错](https://gptwelfare.com/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-welfare-home)** | [Gemini 学生认证与日区最新教程](https://gptwelfare.com/guides/gemini-student-guide/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-gemini-guide) ｜ [SheerID 排错指南](https://gptwelfare.com/guides/sheerid-student-verify/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-sheerid-guide) ｜ [Codex 充值与额度教程](https://gptwelfare.com/guides/codex-recharge/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-codex-guide) ｜ [GPT Plus 充值教程](https://gptwelfare.com/guides/gpt-recharge/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-gpt-guide) |
+| **[🛍️ GoodShopit · 现货直充与过验](https://goodshopit.online/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-shop-home)** | [Gemini 日区/美区直充](https://goodshopit.online/categories/gemini?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-gemini-cat) ｜ [ChatGPT Plus 本人直充](https://goodshopit.online/products/goodshop-gpt-plus-direct?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-gpt-plus) ｜ [Codex 单次接码过验证](https://goodshopit.online/products/codex-phone-once-channel-2?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-codex-sms)（实时价格与库存以页面为准） |
+| **🛠️ 同系列开源排错工具（Codex / GPT）** | [codex-login-troubleshooter（过手机验证/登录 6 项深度自检）](https://github.com/betterzhu6-glitch/codex-login-troubleshooter) ｜ [codex-cli-setup-and-billing-guide-zh（Codex/Plus 计费与环境变量排坑）](https://github.com/betterzhu6-glitch/codex-cli-setup-and-billing-guide-zh) |
+
 ---
 
 ## 前置准备清单
@@ -31,6 +39,7 @@
 ### 2.1 填写验证表单（关键：地区选台湾）
 
 - **国家/地区选择「台湾」**：在台湾地区下可以直接搜索并选择**中国内地高校名称**。
+- **时效补充（2026-12）**：SheerID 学校白名单与地区审核规则会动态收紧。如果当前在台区已无法搜到内地高校或频繁秒拒，可先查看持续更新的 [SheerID 排错与 verificationId 获取指南](https://gptwelfare.com/guides/sheerid-student-verify/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=body-sheerid-guide) / [Gemini 最新认证教程](https://gptwelfare.com/guides/gemini-student-guide/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=body-gemini-guide)；若不想折腾学生资格，也可直接对比非学生渠道的 [Gemini 日区/美区直充方案](https://goodshopit.online/categories/gemini?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=body-gemini-cat)（实时价格与库存以页面为准）。
 - 如实填写姓名、出生日期与邮箱等信息，点击 **「验证我的学生身份」** 进入下一步上传页面。
 - **异常提示**：如果点击后直接弹出红色错误或提示“此优惠不可用/无法验证”，通常说明当前账号已不具备活动资格或触发了环境风控，建议更换干净节点或换号重试。
 
@@ -141,3 +150,12 @@
 
 秒拒一般是自动机审未通过，重新提交一次通常会转入人工审核；若提示材料不足，可补传学生证/校园卡等辅助证明提高通过率。
 </details>
+
+---
+
+## 延伸阅读与配套开源仓库
+
+- **Gemini 持续更新指南**：[Gemini 学生认证与日区 Antigravity 教程（AI 福利站）](https://gptwelfare.com/guides/gemini-student-guide/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=footer-gemini-guide) ｜ [Gemini 日/美区直充核对（GoodShopit）](https://goodshopit.online/categories/gemini?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=footer-gemini-cat)
+- **ChatGPT Plus / Codex 充值指南**：[Codex 怎么充值？2026 Plus/Pro、点数与 API 教程（AI 福利站）](https://gptwelfare.com/guides/codex-recharge/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=footer-codex-recharge) ｜ [GPT 怎么充值图文教程（AI 福利站）](https://gptwelfare.com/guides/gpt-recharge/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=footer-gpt-recharge) ｜ [GPT & Codex 现货分类页（GoodShopit）](https://goodshopit.online/categories/gpt-recharge?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=footer-gpt-cat)
+- **OpenAI Codex 登录与过手机验证工具**：[betterzhu6-glitch/codex-login-troubleshooter](https://github.com/betterzhu6-glitch/codex-login-troubleshooter)（6 项一键自检脚本 + 接码避坑）
+- **Codex CLI 环境变量冲突与计费排坑**：[betterzhu6-glitch/codex-cli-setup-and-billing-guide-zh](https://github.com/betterzhu6-glitch/codex-cli-setup-and-billing-guide-zh)（排查 `insufficient_quota` 与 `add-phone`）
