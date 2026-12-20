@@ -10,6 +10,12 @@
 | **[🛍️ GoodShopit · 现货直充与过验](https://goodshopit.online/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-shop-home)** | [Gemini 日区/美区直充](https://goodshopit.online/categories/gemini?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-gemini-cat) ｜ [ChatGPT Plus 本人直充](https://goodshopit.online/products/goodshop-gpt-plus-direct?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-gpt-plus) ｜ [Codex 单次接码过验证](https://goodshopit.online/products/codex-phone-once-channel-2?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=top-codex-sms)（实时价格与库存以页面为准） |
 | **🛠️ 同系列开源排错工具（Codex / GPT）** | [codex-login-troubleshooter（过手机验证/登录 6 项深度自检）](https://github.com/betterzhu6-glitch/codex-login-troubleshooter) ｜ [codex-cli-setup-and-billing-guide-zh（Codex/Plus 计费与环境变量排坑）](https://github.com/betterzhu6-glitch/codex-cli-setup-and-billing-guide-zh) |
 
+> [!TIP]
+> **2026-12-20 现货分流提示（实时价格与库存以商品页为准）**：
+> - **SheerID 学生认证 / Pro 3 个月免卡暂售罄？** 免学生证明替代：直接看正价 [Gemini 日区本人直充（参考 ¥50/月起 · 现货）](https://goodshopit.online/products/google-ai-jp?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=tip-google-ai-jp) ｜ [Gemini 美区本人直充（参考 ¥50/月起 · 现货）](https://goodshopit.online/products/google-ai-us?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=tip-google-ai-us)。
+> - **卡在 Google 手机短信验证？** 可先核对现货 [Google 一次性短信接码（参考 ¥3）](https://goodshopit.online/products/goodshop-google-sms-once?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=tip-google-sms)（仅收 1 条，建议走到输号页再取号）。
+> - **需要主力编程 / ChatGPT Plus？** 先看 [Codex 怎么充值全对比（免费教程）](https://gptwelfare.com/guides/codex-recharge/?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=tip-codex-recharge) 或核对 [ChatGPT Plus 本人直充（参考 ¥119/月起 · 现货）](https://goodshopit.online/products/goodshop-gpt-plus-direct?utm_source=github&utm_medium=readme&utm_campaign=gemini-jp-guide&utm_content=tip-gpt-plus)。
+
 ---
 
 ## 前置准备清单
